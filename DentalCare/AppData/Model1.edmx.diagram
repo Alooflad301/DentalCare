@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="b9f7d2d5118c4f5aa0029235d49baf93" Name="Diagram1">
+        <EntityTypeShape EntityType="DentalCareDBModel.Appointments" Width="1.5" PointX="3" PointY="5" IsExpanded="true" />
+        <EntityTypeShape EntityType="DentalCareDBModel.AppointmentStatuses" Width="1.5" PointX="0.75" PointY="9.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="DentalCareDBModel.CartItems" Width="1.5" PointX="6" PointY="13.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="DentalCareDBModel.Carts" Width="1.5" PointX="3.75" PointY="26.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="DentalCareDBModel.Dentists" Width="1.5" PointX="0.75" PointY="5.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="DentalCareDBModel.DentistSpecializations" Width="1.5" PointX="6" PointY="5.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="DentalCareDBModel.MedicalRecords" Width="1.5" PointX="8.25" PointY="5.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="DentalCareDBModel.OrderItems" Width="1.5" PointX="0.75" PointY="14.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="DentalCareDBModel.Orders" Width="1.5" PointX="1.5" PointY="19.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="DentalCareDBModel.OrderStatuses" Width="1.5" PointX="1.5" PointY="23.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="DentalCareDBModel.Patients" Width="1.5" PointX="1.5" PointY="25.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="DentalCareDBModel.PaymentMethods" Width="1.5" PointX="1.5" PointY="37.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="DentalCareDBModel.Payments" Width="1.5" PointX="3.75" PointY="20.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="DentalCareDBModel.Roles" Width="1.5" PointX="1.5" PointY="34.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="DentalCareDBModel.Rooms" Width="1.5" PointX="0.75" PointY="11.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="DentalCareDBModel.Services" Width="1.5" PointX="1.5" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="DentalCareDBModel.Specializations" Width="1.5" PointX="3.75" PointY="2" IsExpanded="true" />
+        <EntityTypeShape EntityType="DentalCareDBModel.sysdiagrams" Width="1.5" PointX="5.75" PointY="1.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="DentalCareDBModel.Users" Width="1.5" PointX="1.5" PointY="30" IsExpanded="true" />
+        <EntityTypeShape EntityType="DentalCareDBModel.WorkSchedules" Width="1.5" PointX="3" PointY="12.875" IsExpanded="true" />
+        <AssociationConnector Association="DentalCareDBModel.FK_Appointments_AppointmentStatuses" ManuallyRouted="false" />
+        <AssociationConnector Association="DentalCareDBModel.FK_Appointments_Dentists" ManuallyRouted="false" />
+        <AssociationConnector Association="DentalCareDBModel.FK_Appointments_OrderItems" ManuallyRouted="false" />
+        <AssociationConnector Association="DentalCareDBModel.FK_Appointments_Patients" ManuallyRouted="false" />
+        <AssociationConnector Association="DentalCareDBModel.FK_Appointments_Rooms" ManuallyRouted="false" />
+        <AssociationConnector Association="DentalCareDBModel.FK_MedicalRecords_Appointments" ManuallyRouted="false" />
+        <AssociationConnector Association="DentalCareDBModel.FK_CartItems_Carts" ManuallyRouted="false" />
+        <AssociationConnector Association="DentalCareDBModel.FK_CartItems_Services" ManuallyRouted="false" />
+        <AssociationConnector Association="DentalCareDBModel.FK_Carts_Patients" ManuallyRouted="false" />
+        <AssociationConnector Association="DentalCareDBModel.FK_DentistSpecializations_Dentists" ManuallyRouted="false" />
+        <AssociationConnector Association="DentalCareDBModel.FK_MedicalRecords_Dentists" ManuallyRouted="false" />
+        <AssociationConnector Association="DentalCareDBModel.FK_WorkSchedules_Dentists" ManuallyRouted="false" />
+        <AssociationConnector Association="DentalCareDBModel.FK_DentistSpecializations_Specializations" ManuallyRouted="false" />
+        <AssociationConnector Association="DentalCareDBModel.FK_MedicalRecords_Patients" ManuallyRouted="false" />
+        <AssociationConnector Association="DentalCareDBModel.FK_OrderItems_Orders" ManuallyRouted="false" />
+        <AssociationConnector Association="DentalCareDBModel.FK_OrderItems_Services" ManuallyRouted="false" />
+        <AssociationConnector Association="DentalCareDBModel.FK_Orders_OrderStatuses" ManuallyRouted="false" />
+        <AssociationConnector Association="DentalCareDBModel.FK_Orders_Patients" ManuallyRouted="false" />
+        <AssociationConnector Association="DentalCareDBModel.FK_Payments_Orders" ManuallyRouted="false" />
+        <AssociationConnector Association="DentalCareDBModel.FK_Patients_Users" ManuallyRouted="false" />
+        <AssociationConnector Association="DentalCareDBModel.FK_Payments_PaymentMethods" ManuallyRouted="false" />
+        <AssociationConnector Association="DentalCareDBModel.FK_Users_Roles" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

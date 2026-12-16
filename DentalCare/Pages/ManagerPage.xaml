@@ -1,0 +1,67 @@
+﻿<Page x:Class="DentalCare.Pages.ManagerPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Панель менеджера">
+    <Grid Background="#F3F6FA">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <Border Grid.Row="0" Background="#2878B5" Padding="15">
+            <DockPanel>
+                <TextBlock Text="DentalCare — Панель менеджера" FontSize="24" FontWeight="Bold" Foreground="White" VerticalAlignment="Center"/>
+                <Button Content="Вернуться в каталог" DockPanel.Dock="Right" Padding="12,7" Click="BackButton_Click"/>
+            </DockPanel>
+        </Border>
+        <Grid Grid.Row="1" Margin="15">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="230"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+            <Border Grid.Column="0" Background="White" CornerRadius="10" Padding="10" Margin="0,0,10,0">
+                <StackPanel>
+                    <TextBlock Text="Таблицы базы данных" FontSize="17" FontWeight="Bold" Foreground="#2878B5" Margin="5,5,5,12"/>
+                    <ListBox x:Name="TablesList" SelectionChanged="TablesList_SelectionChanged" FontSize="14">
+                        <ListBoxItem Content="Patients"/>
+                        <ListBoxItem Content="Dentists"/>
+                        <ListBoxItem Content="Specializations"/>
+                        <ListBoxItem Content="DentistSpecializations"/>
+                        <ListBoxItem Content="Services"/>
+                        <ListBoxItem Content="Rooms"/>
+                        <ListBoxItem Content="WorkSchedules"/>
+                        <ListBoxItem Content="AppointmentStatuses"/>
+                        <ListBoxItem Content="OrderStatuses"/>
+                        <ListBoxItem Content="Orders"/>
+                        <ListBoxItem Content="OrderItems"/>
+                        <ListBoxItem Content="Appointments"/>
+                        <ListBoxItem Content="PaymentMethods"/>
+                        <ListBoxItem Content="Payments"/>
+                        <ListBoxItem Content="MedicalRecords"/>
+                        <ListBoxItem Content="Carts"/>
+                        <ListBoxItem Content="CartItems"/>
+                    </ListBox>
+                </StackPanel>
+            </Border>
+            <Border Grid.Column="1" Background="White" CornerRadius="10" Padding="15">
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="*"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+                    <TextBlock x:Name="TableTitle" Text="Выберите таблицу" FontSize="21" FontWeight="Bold" Foreground="#2878B5" Margin="0,0,0,12"/>
+                    <DataGrid x:Name="ManagerDataGrid" Grid.Row="1" AutoGenerateColumns="True" IsReadOnly="False" CanUserAddRows="False" CanUserDeleteRows="False" SelectionMode="Single" SelectionUnit="FullRow" AutoGeneratingColumn="ManagerDataGrid_AutoGeneratingColumn" RowHeaderWidth="30"/>
+                    <StackPanel Grid.Row="2" Margin="0,12,0,0">
+                        <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                            <Button Content="Добавить запись" Height="38" Margin="5" Padding="12,5" Background="#2878B5" Foreground="White" Click="AddButton_Click"/>
+                            <Button Content="Загрузить фотографию" Height="38" Margin="5" Padding="12,5" Background="#2878B5" Foreground="White" Click="PhotoButton_Click"/>
+                            <Button x:Name="AdminDeleteButton" Content="Удалить запись" Height="38" Margin="5" Padding="12,5" Background="#C94C4C" Foreground="White" Click="AdminDeleteButton_Click" Visibility="Collapsed"/>
+                            <Button Content="Сохранить изменения" Height="38" Margin="5" Padding="12,5" Background="#2878B5" Foreground="White" Click="SaveButton_Click"/>
+                        </StackPanel>
+                        <TextBlock Text="Для сохранения изменений нажмите кнопку. Удаление записей менеджеру запрещено." TextWrapping="Wrap" Foreground="Gray" Margin="5"/>
+                    </StackPanel>
+                </Grid>
+            </Border>
+        </Grid>
+    </Grid>
+</Page>

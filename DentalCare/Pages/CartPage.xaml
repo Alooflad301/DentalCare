@@ -1,0 +1,42 @@
+﻿<Page x:Class="DentalCare.Pages.CartPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Корзина">
+    <Grid Background="#F3F6FA">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <Border Grid.Row="0" Background="#2878B5" Padding="15">
+            <TextBlock Text="Моя корзина" FontSize="25" FontWeight="Bold" Foreground="White"/>
+        </Border>
+
+        <ListView x:Name="CartList" Grid.Row="1" Margin="10">
+            <ListView.View>
+                <GridView>
+                    <GridViewColumn Header="Услуга" DisplayMemberBinding="{Binding Services.Name}" Width="250"/>
+                    <GridViewColumn Header="Цена" DisplayMemberBinding="{Binding Services.Price}" Width="120"/>
+                    <GridViewColumn Header="Количество" DisplayMemberBinding="{Binding Quantity}" Width="120"/>
+                </GridView>
+            </ListView.View>
+        </ListView>
+
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Center" Margin="10">
+            <TextBlock Text="Количество:" VerticalAlignment="Center" Margin="5"/>
+            <TextBox x:Name="QuantityText" Width="70" Height="30" Padding="5" Margin="5"/>
+            <Button Content="Изменить количество" Height="35" Margin="5" Padding="10,5" Click="UpdateButton_Click"/>
+            <Button Content="Удалить услугу" Height="35" Margin="5" Padding="10,5" Click="DeleteButton_Click"/>
+        </StackPanel>
+
+        <StackPanel Grid.Row="3" Margin="10">
+            <TextBlock x:Name="TotalText" Text="Итого: 0 руб." FontSize="22" FontWeight="Bold" Foreground="#2878B5" HorizontalAlignment="Right" Margin="5"/>
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                <Button Content="Вернуться в каталог" Height="40" Margin="5" Padding="12,5" Click="BackButton_Click"/>
+                <Button Content="Оформить заказ" Height="40" Margin="5" Padding="12,5" Background="#2878B5" Foreground="White" Click="OrderButton_Click"/>
+            </StackPanel>
+        </StackPanel>
+    </Grid>
+</Page>
