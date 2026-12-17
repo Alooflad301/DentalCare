@@ -242,6 +242,34 @@ namespace DentalCare.Pages
                     priceText.Opacity = 0.5;
             }
         }
+        private void DiscountPanel_Loaded(object sender, RoutedEventArgs e)
+        {
+            StackPanel panel = sender as StackPanel;
+
+            if (panel == null)
+                return;
+
+            Services service = panel.DataContext as Services;
+
+            if (service == null)
+            {
+                panel.Visibility = Visibility.Collapsed;
+                return;
+            }
+
+            decimal oldPrice = Convert.ToDecimal(service.OldPrice);
+            decimal price = Convert.ToDecimal(service.Price);
+            decimal discount = Convert.ToDecimal(service.DiscountPercent);
+
+            if (oldPrice > price && discount > 0)
+            {
+                panel.Visibility = Visibility.Visible;
+            }
+            else
+            {
+                panel.Visibility = Visibility.Collapsed;
+            }
+        }
 
         private void AddCartButton_Click(object sender, RoutedEventArgs e)
         {
