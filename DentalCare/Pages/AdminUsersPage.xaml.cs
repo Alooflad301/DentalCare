@@ -385,7 +385,6 @@ namespace DentalCare.Pages
                 {
                     entry.State = System.Data.Entity.EntityState.Unchanged;
                 }
-
                 MessageBox.Show("Ошибка удаления пользователя: " + ex.Message);
             }
         }
